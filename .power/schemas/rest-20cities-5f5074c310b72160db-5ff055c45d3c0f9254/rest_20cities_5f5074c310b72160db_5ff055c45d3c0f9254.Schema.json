@@ -1,0 +1,246 @@
+{
+  "name": "shared_rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+  "id": "/providers/Microsoft.PowerApps/apis/shared_rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+  "type": "Microsoft.PowerApps/apis",
+  "properties": {
+    "displayName": "REST Cities",
+    "iconUri": "https://defaulticons.powerapps.com/defaulticons/api-dedicated.png",
+    "iconBrandColor": "#007ee5",
+    "contact": {},
+    "license": {},
+    "apiEnvironment": "Shared",
+    "isCustomApi": true,
+    "blobUrisAreProxied": false,
+    "connectionParameters": {
+      "api_key": {
+        "type": "securestring",
+        "uiDefinition": {
+          "displayName": "api_key",
+          "description": "The api_key for this api",
+          "tooltip": "Provide your api_key",
+          "constraints": {
+            "tabIndex": 2,
+            "clearText": false,
+            "required": "true"
+          }
+        }
+      }
+    },
+    "swagger": {
+      "swagger": "2.0",
+      "info": {
+        "title": "REST Cities",
+        "description": "",
+        "version": "1.0"
+      },
+      "host": "usa002-004.azure-apihub.net",
+      "basePath": "/apim/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+      "schemes": [
+        "https",
+        "http"
+      ],
+      "consumes": [],
+      "produces": [],
+      "paths": {
+        "/{connectionId}/name": {
+          "get": {
+            "responses": {
+              "default": {
+                "description": "default",
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "type": "object",
+                      "properties": {
+                        "objects": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "names.common": {
+                                "type": "string",
+                                "description": "names.common"
+                              },
+                              "codes.alpha_2": {
+                                "type": "string",
+                                "description": "codes.alpha_2"
+                              },
+                              "flag.emoji": {
+                                "type": "string",
+                                "description": "flag.emoji"
+                              },
+                              "capitals": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                },
+                                "description": "capitals"
+                              },
+                              "region": {
+                                "type": "string",
+                                "description": "region"
+                              },
+                              "subregion": {
+                                "type": "string",
+                                "description": "subregion"
+                              }
+                            }
+                          },
+                          "description": "objects"
+                        },
+                        "meta": {
+                          "type": "object",
+                          "properties": {
+                            "total": {
+                              "type": "integer",
+                              "format": "int32",
+                              "description": "total"
+                            },
+                            "count": {
+                              "type": "integer",
+                              "format": "int32",
+                              "description": "count"
+                            },
+                            "limit": {
+                              "type": "integer",
+                              "format": "int32",
+                              "description": "limit"
+                            },
+                            "offset": {
+                              "type": "integer",
+                              "format": "int32",
+                              "description": "offset"
+                            },
+                            "more": {
+                              "type": "boolean",
+                              "description": "more"
+                            }
+                          },
+                          "description": "meta"
+                        }
+                      },
+                      "description": "data"
+                    }
+                  }
+                }
+              }
+            },
+            "summary": "Search countries",
+            "description": "",
+            "operationId": "SearchCountries",
+            "parameters": [
+              {
+                "name": "connectionId",
+                "in": "path",
+                "required": true,
+                "x-ms-visibility": "internal",
+                "type": "string"
+              },
+              {
+                "name": "q",
+                "in": "query",
+                "required": false,
+                "type": "string",
+                "x-ms-visibility": "important"
+              },
+              {
+                "name": "limit",
+                "in": "query",
+                "required": false,
+                "type": "integer"
+              },
+              {
+                "name": "response_fields",
+                "in": "query",
+                "required": false,
+                "type": "string"
+              }
+            ],
+            "x-ms-visibility": "important"
+          }
+        }
+      },
+      "definitions": {},
+      "parameters": {},
+      "responses": {},
+      "security": [
+        {
+          "api_key": []
+        }
+      ],
+      "tags": [],
+      "securityDefinitions": {
+        "api_key": {
+          "type": "apiKey",
+          "in": "header",
+          "name": "Authorization"
+        }
+      }
+    },
+    "runtimeUrls": [
+      "https://eb927743-ede6-e270-a2f6-936d29600518.09.custom.usa002.azure-apihub.net/apim/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+      "http://eb927743-ede6-e270-a2f6-936d29600518.09.custom.usa002.azure-apihub.net/apim/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254"
+    ],
+    "primaryRuntimeUrl": "https://eb927743-ede6-e270-a2f6-936d29600518.09.custom.usa002.azure-apihub.net/apim/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+    "doNotUseApiHubNetRuntimeUrl": "https://eb927743-ede6-e270-a2f6-936d29600518.09.custom.usa002.azure-apihub.net/apim/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+    "metadata": {
+      "source": "powerapps-user-defined",
+      "brandColor": "#007ee5",
+      "contact": {},
+      "license": {},
+      "publisherUrl": null,
+      "serviceUrl": null,
+      "documentationUrl": null,
+      "environmentName": "eb927743-ede6-e270-a2f6-936d29600518",
+      "xrmConnectorId": null,
+      "almMode": "Environment",
+      "parameters": {},
+      "useNewApimVersion": "True",
+      "createdBy": "{\"id\":\"61c6dbde-bc2c-4efe-b1bf-039a2549bd6f\",\"displayName\":\"Rushikesh Veeramally\",\"email\":\"rushikeshveeramally@rushikeshveeramally.onmicrosoft.com\",\"type\":\"User\",\"userType\":\"NotSpecified\",\"tenantId\":\"23802c13-e700-4880-b745-3890fe0f9428\",\"userPrincipalName\":\"rushikeshveeramally@rushikeshveeramally.onmicrosoft.com\"}",
+      "modifiedBy": "{\"id\":\"61c6dbde-bc2c-4efe-b1bf-039a2549bd6f\",\"displayName\":\"Rushikesh Veeramally\",\"email\":\"rushikeshveeramally@rushikeshveeramally.onmicrosoft.com\",\"type\":\"User\",\"userType\":\"NotSpecified\",\"tenantId\":\"23802c13-e700-4880-b745-3890fe0f9428\",\"userPrincipalName\":\"rushikeshveeramally@rushikeshveeramally.onmicrosoft.com\"}",
+      "allowSharing": false,
+      "rateLimit": 0
+    },
+    "capabilities": [],
+    "description": "",
+    "apiDefinitions": {
+      "originalSwaggerUrl": "https://usa002004wus3ext.blob.core.windows.net/api-swagger-files/unitedstates-002/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254.json_original?skoid=e6898b49-53e1-4e33-bbf3-f68cbec72336&sktid=33e01921-4d64-4f8c-a055-5bdaffd5e33d&skt=2026-06-26T06%3A42%3A20Z&ske=2026-06-27T06%3A42%3A20Z&sks=b&skv=2025-01-05&sv=2025-01-05&spr=https&se=2026-06-26T23%3A25%3A37Z&sr=b&sp=r&sig=F9%2Bc85uos%2BXiPcI2IJylkHAa%2BaGeLOB%2FMgGjp6fEllA%3D",
+      "modifiedSwaggerUrl": "https://usa002004wus3ext.blob.core.windows.net/api-swagger-files/unitedstates-002/rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254.json?skoid=e6898b49-53e1-4e33-bbf3-f68cbec72336&sktid=33e01921-4d64-4f8c-a055-5bdaffd5e33d&skt=2026-06-26T06%3A42%3A20Z&ske=2026-06-27T06%3A42%3A20Z&sks=b&skv=2025-01-05&sv=2025-01-05&spr=https&se=2026-06-26T23%3A25%3A37Z&sr=b&sp=r&sig=uvNDWUm0UjdBZet5zsKOoDoH9juEnfqpQKg3MSG9LLc%3D"
+    },
+    "policyTemplateInstances": [],
+    "backendService": {
+      "serviceUrl": "https://api.restcountries.com/countries/v5"
+    },
+    "createdBy": {
+      "id": "61c6dbde-bc2c-4efe-b1bf-039a2549bd6f",
+      "displayName": "Rushikesh Veeramally",
+      "email": "rushikeshveeramally@rushikeshveeramally.onmicrosoft.com",
+      "type": "User",
+      "userType": "NotSpecified",
+      "tenantId": "23802c13-e700-4880-b745-3890fe0f9428",
+      "userPrincipalName": "rushikeshveeramally@rushikeshveeramally.onmicrosoft.com"
+    },
+    "modifiedBy": {
+      "id": "61c6dbde-bc2c-4efe-b1bf-039a2549bd6f",
+      "displayName": "Rushikesh Veeramally",
+      "email": "rushikeshveeramally@rushikeshveeramally.onmicrosoft.com",
+      "type": "User",
+      "userType": "NotSpecified",
+      "tenantId": "23802c13-e700-4880-b745-3890fe0f9428",
+      "userPrincipalName": "rushikeshveeramally@rushikeshveeramally.onmicrosoft.com"
+    },
+    "createdTime": "2026-06-26T21:47:20.5365586Z",
+    "changedTime": "2026-06-26T22:21:27.6740392Z",
+    "environment": {
+      "id": "/providers/Microsoft.PowerApps/environments/eb927743-ede6-e270-a2f6-936d29600518",
+      "name": "eb927743-ede6-e270-a2f6-936d29600518"
+    },
+    "tier": "Standard",
+    "publisher": "Rushikesh Veeramally",
+    "almMode": "Environment",
+    "parameters": {},
+    "rateLimit": 0,
+    "apiVersion": "None"
+  }
+}

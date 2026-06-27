@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "appId": "67bcb0e7-31f9-4e46-951e-cdb94c797f45",
+  "appDisplayName": "Flowboard",
+  "region": "prod",
+  "appType": "CodeApp",
+  "environmentId": "eb927743-ede6-e270-a2f6-936d29600518",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {
+    "652a520f-bec1-4d3b-9e08-e7541491344e": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_rest-20cities-5f5074c310b72160db-5ff055c45d3c0f9254",
+      "displayName": "REST Cities",
+      "dataSources": [
+        "rest_20cities_5f5074c310b72160db_5ff055c45d3c0f9254"
+      ],
+      "dataSets": {}
+    },
+    "e8f67d88-9db4-4c4e-ac40-f1a47817d210": {
+      "id": "/providers/Microsoft.PowerApps/apis/shared_copilot-20agent-5f5074c310b72160db-5ff055c45d3c0f9254",
+      "displayName": "Copilot Agent",
+      "dataSources": [
+        "copilot_20agent_5f5074c310b72160db_5ff055c45d3c0f9254"
+      ],
+      "dataSets": {}
+    }
+  },
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "requests": {
+          "entitySetName": "ppa_requests",
+          "logicalName": "ppa_request",
+          "isHidden": false
+        },
+        "users": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser",
+          "isHidden": false
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
